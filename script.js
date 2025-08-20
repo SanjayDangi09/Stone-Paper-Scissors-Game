@@ -7,6 +7,16 @@ const msg = document.querySelector("#msg")
 const userScorePara = document.querySelector("#user-score");
 const compScorePara = document.querySelector("#comp-score");
 
+const resetBtn = document.querySelector(".Reset-btn");
+
+const reset = resetBtn.addEventListener("click", () =>{
+    userScore = 0;
+    compScore = 0;
+
+    userScorePara.innerText = userScore;
+    compScorePara.innerText = compScore;
+});
+
 const getCompChoice = () =>{
     const options = ["Stone", "Paper" , "Scissors"];
     const randIndx = Math.floor(Math.random() * 3);
